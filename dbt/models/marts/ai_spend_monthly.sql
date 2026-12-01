@@ -7,3 +7,8 @@ union all
 
 select month, department, 'Microsoft 365 Copilot' as tool, cost_usd
 from {{ ref('stg_m365_copilot_seats') }}
+
+union all
+
+select month, department, 'GitHub Copilot' as tool, cost_usd
+from {{ ref('stg_github_copilot_seats') }}
