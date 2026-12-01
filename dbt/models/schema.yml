@@ -28,4 +28,4 @@ models:
       - name: tool
         tests:
           - accepted_values:
-              values: ["Azure OpenAI", "Microsoft 365 Copilot"]
+              values: ["Azure OpenAI", "Microsoft 365 Copilot", "GitHub Copilot"]
